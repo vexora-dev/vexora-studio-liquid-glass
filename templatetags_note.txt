@@ -1,0 +1,1 @@
+Le template module_list utilise le filtre attr : ajoutez studio/templatetags/__init__.py et studio/templatetags/studio_tags.py (fournis).
